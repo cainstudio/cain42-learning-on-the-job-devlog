@@ -1,6 +1,8 @@
 # CAIN-42 development log, 16 December 2026: learning on the job
 
-AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Independent external scientific replications: 0
+AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED
+
+Nobody outside the project has repeated this study yet. Across the project: 1 signed and published external reproduction ([Darla Brown](https://zenodo.org/records/25246277), frozen KSR-81R engine only; run output not public yet) and 0 independent scientific replications.
 
 > **Development results only.** One or two seeds per setting, no frozen plan, no significance tests. Designs were changed after looking at results. Nothing here is a confirmed claim.
 

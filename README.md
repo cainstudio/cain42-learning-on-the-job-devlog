@@ -2,7 +2,7 @@
 
 AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED
 
-Nobody outside the project has repeated this study yet. Across the project: 1 signed and published external reproduction ([Darla Brown](https://zenodo.org/records/25246277), frozen KSR-81R engine only; run output not public yet) and 0 independent scientific replications.
+This is an internal study. External verification of CAIN-42: [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (signed paid offline review, 165 checks across 100 repositories) · [Darla Brown](https://zenodo.org/records/25246277) (signed reproduction of the frozen KSR-81R engine; run output not public yet). Neither covered this study.
 
 > **Development results only.** One or two seeds per setting, no frozen plan, no significance tests. Designs were changed after looking at results. Nothing here is a confirmed claim.
 

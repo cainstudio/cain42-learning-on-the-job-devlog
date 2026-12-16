@@ -1,0 +1,1 @@
+Stopped by its author at 2026-12-16 02:14 UTC after 47 of 48 runs: default rule clearly above mutants and random rules; CPU moved to PAY-1. Ignition strong-start screen not run.

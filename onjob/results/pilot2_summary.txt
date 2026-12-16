@@ -1,0 +1,15 @@
+== grid HIER seeds [1]
+  LAWS    all  32.3%  second half  38.7%  per seed [97]  ops/task 1848  large-block tasks 10.7%
+  ONLINE  all  32.3%  second half  31.3%  per seed [97]  ops/task 1808  large-block tasks 24.3%  functions [[4, 9, 10, 10, 10]]
+  NOFEED  all  38.7%  second half  43.3%  per seed [116]  ops/task 1714  large-block tasks 22.3%  functions [[4, 7, 10, 10, 10]]
+  ONCE    all  37.3%  second half  39.3%  per seed [112]  ops/task 1605  large-block tasks 22.3%
+  RANDOM  all  30.7%  second half  34.0%  per seed [92]  ops/task 2068  large-block tasks 13.6%
+  ORACLE  all  51.7%  second half  51.3%  per seed [155]  ops/task 1383  large-block tasks 55.3%
+== str HIER seeds [1]
+  LAWS    all  31.0%  second half  30.0%  per seed [93]  ops/task 2203  large-block tasks 13.8%
+  ONLINE  all  24.3%  second half  22.0%  per seed [73]  ops/task 2319  large-block tasks 20.0%  functions [[3, 5, 7, 10, 10]]
+  NOFEED  all  30.7%  second half  26.0%  per seed [92]  ops/task 2146  large-block tasks 20.0%  functions [[3, 6, 10, 10, 10]]
+  ONCE    all  25.7%  second half  24.7%  per seed [77]  ops/task 2263  large-block tasks 20.0%
+  RANDOM  all  20.0%  second half  14.7%  per seed [60]  ops/task 2484  large-block tasks 15.4%
+  ORACLE  all  35.7%  second half  16.0%  per seed [107]  ops/task 1922  large-block tasks 69.2%
+== str STRUCT seeds []

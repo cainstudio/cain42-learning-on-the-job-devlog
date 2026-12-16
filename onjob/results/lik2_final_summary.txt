@@ -1,0 +1,30 @@
+shared structure 8 worlds
+  FIXED     35.7%  vs FIXED  +0.0 (better in 0)  vs NOFEED -14.6
+  ONLINE    45.8%  vs FIXED +10.1 (better in 8)  vs NOFEED  -4.5
+  NOFEED    50.3%  vs FIXED +14.6 (better in 8)  vs NOFEED  +0.0
+  ON_W      41.6%  vs FIXED  +6.0 (better in 5)  vs NOFEED  -8.7
+  ON_X      43.1%  vs FIXED  +7.5 (better in 8)  vs NOFEED  -7.2
+  ON_T      47.8%  vs FIXED +12.2 (better in 8)  vs NOFEED  -2.5
+  ON_WX     43.7%  vs FIXED  +8.0 (better in 8)  vs NOFEED  -6.6
+  ON_WT     43.8%  vs FIXED  +8.2 (better in 6)  vs NOFEED  -6.5
+  ON_N      51.8%  vs FIXED +16.1 (better in 8)  vs NOFEED  +1.5
+  ON_NWX    48.0%  vs FIXED +12.3 (better in 8)  vs NOFEED  -2.3
+  ON_WF     48.9%  vs FIXED +13.2 (better in 8)  vs NOFEED  -1.4
+  ON_WXF    42.1%  vs FIXED  +6.5 (better in 8)  vs NOFEED  -8.2
+  ON_WXR    43.1%  vs FIXED  +7.5 (better in 7)  vs NOFEED  -7.2
+  TEACHER   57.6%  vs FIXED +22.0 (better in 8)  vs NOFEED  +7.3
+nothing shared 3 worlds
+  FIXED     46.4%  vs FIXED  +0.0 (better in 0)  vs NOFEED  -5.2
+  ONLINE    44.6%  vs FIXED  -1.9 (better in 1)  vs NOFEED  -7.1
+  NOFEED    51.7%  vs FIXED  +5.2 (better in 3)  vs NOFEED  +0.0
+  ON_W      41.4%  vs FIXED  -5.0 (better in 0)  vs NOFEED -10.2
+  ON_X      43.8%  vs FIXED  -2.7 (better in 1)  vs NOFEED  -7.9
+  ON_T      46.0%  vs FIXED  -0.4 (better in 1)  vs NOFEED  -5.7
+  ON_WX     44.6%  vs FIXED  -1.9 (better in 1)  vs NOFEED  -7.1
+  ON_WT     42.1%  vs FIXED  -4.3 (better in 0)  vs NOFEED  -9.6
+  ON_N      47.4%  vs FIXED  +1.0 (better in 2)  vs NOFEED  -4.2
+  ON_NWX    46.4%  vs FIXED  -0.0 (better in 2)  vs NOFEED  -5.2
+  ON_WF     52.8%  vs FIXED  +6.3 (better in 3)  vs NOFEED  +1.1
+  ON_WXF    46.9%  vs FIXED  +0.4 (better in 2)  vs NOFEED  -4.8
+  ON_WXR    46.0%  vs FIXED  -0.4 (better in 1)  vs NOFEED  -5.7
+  TEACHER   55.9%  vs FIXED  +9.4 (better in 3)  vs NOFEED  +4.2

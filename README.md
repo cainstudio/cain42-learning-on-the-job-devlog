@@ -24,7 +24,23 @@ What we take from this, as hypotheses to test:
 - **The recursive loop did not help.** Row 3 learns from its own improving finds and row 4 does not. Row 4 was ahead in five of six columns.
 - **Building its own functions did not help on top** of learning what to try first. The version without functions led in all six.
 - **There is often room left.** True programs teach much better in some settings (58% against 26-29% on text, seed 1), so the quality of CAIN's own finds may be the bottleneck.
-- **Three fixes did not help on seed 2, text only:** counting hard finds more, reserving half the budget for unlearned search, and retrying old failures. That pilot was still running at publication; only its finished blocks are included.
+- **Fixes for learning from its own finds did not help** (see the final pilot below).
+
+### Final pilot (added later on 16 December)
+The pilot was stopped after 11 of 30 planned worlds to free the server. Averages over complete worlds, all development:
+
+| Version | Shared structure, 8 worlds | Nothing shared, 3 worlds |
+|---|---|---|
+| Never learns | 35.7% | 46.4% |
+| **Learns what to try first** | **51.8%** | 47.4% |
+| Also builds its own functions | 45.8% | 44.6% |
+| Same, but learns from the non-learning solver's finds | 50.3% | 51.7% |
+| Own finds, hard finds count more | 41.6% | 41.4% |
+| Own finds, half the budget on unlearned search | 43.1% | 43.8% |
+| Own finds, hard finds count more, half the budget unlearned, old failures retried | 43.1% | 46.0% |
+| Taught with the true programs | 57.6% | 55.9% |
+
+Learning what to try first was ahead of never learning in all 8 worlds with shared structure. The last three "own finds" rows also build functions; retries used extra operations. Other variants are in `onjob/results/lik2_final_summary.txt`.
 
 ### How we got there
 1. **V13's learning, taken apart** (`run.py`, `pilot1`): the algebraic laws CAIN discovers for itself took solved tasks from 9.5% to 38.5% on text and from 20.5% to 43.0% on grids, for about 2,500 operations. V13's learned function library cost about 39,000 more. It helped on grids (55.0%) and hurt on text (29.0%).
@@ -57,4 +73,4 @@ python3 -B onjob/recheck.py   # regenerates the tasks and replays every program 
 The replay uses the same operation definitions as the study, so it is not an independent implementation.
 
 ## Next
-Finish the bias-fix pilot on more seeds, then freeze a plan for the one effect that looks solid (learning what to try first) and the recursion test, on fresh seeds with equal operations.
+[ONJOB-1](https://github.com/cainstudio/cain42-onjob-1-learning-study) tests learning what to try first, and the recursive loop, on 20 fresh seeds and a new domain. Its plan was published before any of those seeds ran.

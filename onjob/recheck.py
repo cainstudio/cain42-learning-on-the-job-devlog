@@ -2,7 +2,7 @@
 import os, sys, gzip, json, glob
 os.chdir(os.path.dirname(os.path.abspath(__file__))); from world import *
 bad = n = 0; W = {}
-for f in ['results/lik_dev.jsonl.gz'] + sorted(glob.glob('results/lik2_*_partial.jsonl.gz')):
+for f in ['results/lik_dev.jsonl.gz'] + sorted(glob.glob('results/lik2_*_partial.jsonl.gz') + glob.glob('results/lik2_*_final.jsonl.gz')):
     for l in gzip.open(f, 'rt'):
         r = json.loads(l); k = r['d'], r['w'], r['s'], len(r['rows'])
         if k not in W: W = {k: make(*k[:3], 0, k[3])}
